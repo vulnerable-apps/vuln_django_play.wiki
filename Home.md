@@ -9,9 +9,6 @@ docker tag vuln_django insecureapps/vuln_django:latest
 Docker compose file:
 
 ```bash
-# Build the dev stage of the Dockerfile, and run it with local ports.
-version: '3.7'
-
 services:
   vuln-django:
     image: insecureapps/vuln_django:latest
